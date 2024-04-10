@@ -4,6 +4,9 @@ The car park provides cargo transportation services by utilizing its own park of
 # Wiki parts
 * [Functional requirements](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Functional-requirements)
 * [Glossary](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Glossary)
+* [Project specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Project-specification)
+* [Additional specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Additional-specification)
+* [Database scheme](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Database-scheme)
 # Github Pages
 # Authors 
 * [Stanislav Senkevich](https://github.com/Stanislau-Senkevich)
