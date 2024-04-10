@@ -9,7 +9,8 @@ Key functionalities include retrieving specific information about completed orde
 * [Project specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Project-specification)
 * [Additional specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Additional-specification)
 * [Database scheme](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/wiki/Database-scheme)
-# Github Pages
+# GitHub Pages
+[GitHub Pages](https://fpmi-tp2024.github.io/tpmp-gpd-lab5-hryakopluxi/)
 # Authors 
 * [Stanislav Senkevich](https://github.com/Stanislau-Senkevich)
 * [Yulia Raitsyna](https://github.com/yuliaraitsyna)
