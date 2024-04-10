@@ -2,7 +2,7 @@
 ![Use Case diagram (1)](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/assets/60287872/6a09b34f-049c-49d0-a1a1-b86691779be8)
 
 ## Functional requirements
-|| Function                                           | Behavior                                                                                          |
+|Function                                           | Behavior                                                                                          |
 |----------------------------------------------------|------------------------------------------------------------------------------------------------|
 | View Completed Orders by Driver and Time Period   | Users can view a list of completed orders for a specific driver within a specified time period. |
 | View Total Mileage and Load of a Car               | Users can access the total mileage and total weight of cargo transported by a specific vehicle.  |
@@ -20,8 +20,6 @@
 | Update Order Information                        | Users can modify existing order details, such as the date, mileage, cargo weight, and transportation cost, as needed. |
 | Update Order Status                             | The system allows users to update the status of orders, such as marking them as completed or pending, to keep track of ongoing operations. |
 | Update Login or Password                        | Users can update their login credentials, including the username and password, for enhanced security measures. |
-| Logout                                          | The system provides an option for users to log out of their accounts to ensure data privacy and security. |
-| Exit                                             | Users have the capability to exit the system and close the application when they have completed their tasks. |
 
 ## User Stories
 | As a | I want to | So that | To do |
