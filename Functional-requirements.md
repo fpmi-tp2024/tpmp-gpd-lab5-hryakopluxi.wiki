@@ -1,6 +1,5 @@
 ## Use-Case diagram
-![Use Case diagram (1)](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/assets/60287872/6a09b34f-049c-49d0-a1a1-b86691779be8)
-
+![usecase](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-hryakopluxi/blob/documentation/diagrams/usecasediagram.png)
 ## Functional requirements
 |Function                                           | Behavior                                                                                          |
 |----------------------------------------------------|------------------------------------------------------------------------------------------------|
